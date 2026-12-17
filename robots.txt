@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://karenmera.github.io/sitemap.xml
+Host: https://karenmera.github.io
